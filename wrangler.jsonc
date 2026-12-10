@@ -1,0 +1,12 @@
+{
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "asian",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Everything in this folder is published as the website.
+    "directory": "./public",
+    // Any address that does not match a file shows index.html,
+    // so older links such as /solidarity-vigil-vienna.html keep working.
+    "not_found_handling": "single-page-application"
+  }
+}
